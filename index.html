@@ -4,66 +4,83 @@
 <head>
 
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#5A321E">
+
+    <title>IVFT | Cartographie SIG, environnement et foresterie à Beni (Nord-Kivu)</title>
 
     <meta name="description"
-          content="IVFT - Ingénierie Verte des Forêts et des Terres. Cabinet de consultance spécialisé en environnement, agriculture, élevage, cartographie et SIG.">
+          content="IVFT – Ingénierie Verte des Forêts et des Terres : cabinet de consultance à Beni (Nord-Kivu, RDC) en cartographie, SIG, télédétection, foresterie, agriculture et gestion des ressources naturelles.">
 
-    <title>IVFT | Ingénierie Verte des Forêts et des Terres</title>
+    <link rel="canonical" href="https://ivft-d.github.io/ivft/">
+
+    <!-- Icône de l'onglet -->
+    <link rel="icon" href="images/logo.png" type="image/png">
+
+    <!-- Aperçu lors du partage (WhatsApp, Facebook, LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="IVFT">
+    <meta property="og:title" content="IVFT – Ingénierie Verte des Forêts et des Terres">
+    <meta property="og:description"
+          content="Cartographie, SIG, télédétection, foresterie et agriculture durable à Beni, Nord-Kivu (RDC).">
+    <meta property="og:url" content="https://ivft-d.github.io/ivft/">
+    <meta property="og:image" content="https://ivft-d.github.io/ivft/images/paysage.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Données structurées pour Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "IVFT – Ingénierie Verte des Forêts et des Terres",
+      "url": "https://ivft-d.github.io/ivft/",
+      "logo": "https://ivft-d.github.io/ivft/images/logo.png",
+      "image": "https://ivft-d.github.io/ivft/images/paysage.jpg",
+      "email": "ivft.contact@gmail.com",
+      "telephone": "+243975370985",
+      "description": "Cabinet de consultance en cartographie, SIG, télédétection, foresterie, agriculture et gestion des ressources naturelles.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Beni",
+        "addressRegion": "Nord-Kivu",
+        "addressCountry": "CD"
+      },
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61577218957711",
+        "https://www.linkedin.com/company/ing%C3%A9nierie-verte-des-for%C3%AAts-et-des-terres/"
+      ]
+    }
+    </script>
 
 
-    <!-- =====================================================
-         POLICE
-    ====================================================== -->
-
+    <!-- POLICE -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
-
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
           rel="stylesheet">
 
-
-    <!-- =====================================================
-         FONT AWESOME
-    ====================================================== -->
-
+    <!-- FONT AWESOME -->
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 
     <style>
 
-
         /* =====================================================
            VARIABLES
         ====================================================== */
 
         :root {
-
             --chocolat: #5A321E;
-
             --chocolat-fonce: #3B2114;
-
             --chocolat-clair: #7A4A2E;
-
             --vert: #4F7D35;
-
             --vert-clair: #7FA65A;
-
             --creme: #F8F5F0;
-
-            --blanc: #FFFFFF;
-
             --texte: #333333;
-
-            --gris: #777777;
-
+            --gris: #666666;
         }
-
 
 
         /* =====================================================
@@ -71,58 +88,61 @@
         ====================================================== */
 
         * {
-
             margin: 0;
-
             padding: 0;
-
             box-sizing: border-box;
-
         }
-
 
         html {
-
             scroll-behavior: smooth;
-
+            overflow-x: hidden;
         }
-
 
         body {
-
             font-family: 'Montserrat', sans-serif;
-
             color: var(--texte);
-
             background: white;
-
             line-height: 1.6;
-
+            overflow-x: hidden;
         }
-
 
         img {
-
             max-width: 100%;
-
             display: block;
-
         }
-
 
         a {
-
             text-decoration: none;
-
         }
-
 
         section {
-
             scroll-margin-top: 80px;
-
         }
 
+        /* Focus visible pour la navigation au clavier */
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible {
+            outline: 3px solid #E9C7A9;
+            outline-offset: 3px;
+        }
+
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 10px;
+            z-index: 2000;
+            padding: 10px 16px;
+            background: white;
+            color: var(--chocolat);
+            font-weight: 700;
+            border-radius: 6px;
+        }
+
+        .skip-link:focus {
+            left: 10px;
+        }
 
 
         /* =====================================================
@@ -130,140 +150,75 @@
         ====================================================== */
 
         .navbar {
-
             position: fixed;
-
             top: 0;
-
             left: 0;
-
             width: 100%;
-
             height: 80px;
-
             display: flex;
-
             align-items: center;
-
             justify-content: space-between;
-
             padding: 0 7%;
-
             background: var(--chocolat);
-
             z-index: 1000;
-
             box-shadow: 0 4px 18px rgba(0,0,0,0.18);
-
         }
-
-
-
-        /* LOGO */
 
         .logo {
-
             display: flex;
-
             align-items: center;
-
         }
-
 
         .logo img {
-
             height: 58px;
-
             width: auto;
-
             max-width: 190px;
-
             object-fit: contain;
-
         }
-
-
-
-        /* MENU */
 
         .nav-links {
-
             display: flex;
-
             align-items: center;
-
             gap: 34px;
-
             list-style: none;
-
         }
-
 
         .nav-links a {
-
             position: relative;
-
             color: white;
-
             font-size: 14px;
-
             font-weight: 600;
-
             transition: 0.3s;
-
         }
-
 
         .nav-links a:hover {
-
             color: #E9C7A9;
-
         }
-
 
         .nav-links a::after {
-
             content: "";
-
             position: absolute;
-
             left: 0;
-
             bottom: -8px;
-
             width: 0;
-
             height: 2px;
-
             background: #E9C7A9;
-
             transition: 0.3s;
-
         }
-
 
         .nav-links a:hover::after {
-
             width: 100%;
-
         }
-
-
-
-        /* BOUTON MENU MOBILE */
 
         .menu-toggle {
-
             display: none;
-
+            background: none;
+            border: none;
             color: white;
-
-            font-size: 25px;
-
+            font-size: 26px;
             cursor: pointer;
-
+            padding: 8px;
         }
-
 
 
         /* =====================================================
@@ -271,201 +226,148 @@
         ====================================================== */
 
         .hero {
-
             min-height: 100vh;
-
             position: relative;
-
             display: flex;
-
             align-items: center;
-
             justify-content: center;
-
             text-align: center;
+            padding: 120px 20px 100px;
 
-            padding: 120px 20px 90px;
-
-
+            background-color: var(--chocolat-fonce);
             background-image:
-
-                linear-gradient(
-                    rgba(35, 18, 10, 0.58),
-                    rgba(35, 18, 10, 0.68)
-                ),
-
+                linear-gradient(rgba(35, 18, 10, 0.58), rgba(35, 18, 10, 0.68)),
                 url("images/paysage.jpg");
-
-
             background-size: cover;
-
             background-position: center;
-
             background-attachment: fixed;
-
         }
-
 
         .hero-content {
-
             max-width: 1050px;
-
             color: white;
-
         }
-
 
         .hero h1 {
-
-            font-size: clamp(36px, 5vw, 68px);
-
+            font-size: clamp(32px, 5vw, 64px);
             line-height: 1.15;
-
             font-weight: 800;
-
             margin-bottom: 28px;
-
             text-shadow: 0 4px 18px rgba(0,0,0,0.45);
-
         }
-
 
         .hero-line {
-
             width: 110px;
-
             height: 4px;
-
             margin: 0 auto 30px;
-
             background: #D6A77A;
-
             border-radius: 10px;
-
         }
-
 
         .hero-description {
-
             max-width: 850px;
-
-            margin: auto;
-
+            margin: 0 auto 38px;
             font-size: clamp(16px, 2vw, 21px);
-
             line-height: 1.8;
-
             color: rgba(255,255,255,0.96);
-
             text-shadow: 0 2px 8px rgba(0,0,0,0.35);
-
         }
 
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 14px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px 28px;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: #D6A77A;
+            color: var(--chocolat-fonce);
+        }
+
+        .btn-primary:hover {
+            background: #E9C7A9;
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            border: 2px solid rgba(255,255,255,0.7);
+            color: white;
+        }
+
+        .btn-outline:hover {
+            background: white;
+            color: var(--chocolat);
+            transform: translateY(-3px);
+        }
 
         .scroll-down {
-
             position: absolute;
-
             bottom: 25px;
-
             left: 50%;
-
             transform: translateX(-50%);
-
             color: white;
-
-            font-size: 11px;
-
+            font-size: 12px;
             letter-spacing: 2px;
-
             text-transform: uppercase;
-
         }
-
 
         .scroll-down i {
-
             display: block;
-
             margin-top: 8px;
-
             animation: bounce 1.5s infinite;
-
         }
-
 
         @keyframes bounce {
-
-            0%,100% {
-
-                transform: translateY(0);
-
-            }
-
-            50% {
-
-                transform: translateY(7px);
-
-            }
-
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(7px); }
         }
-
 
 
         /* =====================================================
-           STRUCTURE COMMUNE DES SECTIONS
+           STRUCTURE COMMUNE
         ====================================================== */
 
         .section {
-
             padding: 100px 8%;
-
         }
-
 
         .section-header {
-
             text-align: center;
-
             max-width: 750px;
-
             margin: 0 auto 60px;
-
         }
-
 
         .section-header h2 {
-
             font-size: clamp(30px, 4vw, 45px);
-
             color: var(--chocolat);
-
             margin-bottom: 18px;
-
         }
-
 
         .section-line {
-
             width: 75px;
-
             height: 3px;
-
             background: var(--chocolat-clair);
-
             margin: auto;
-
         }
-
 
         .section-header p {
-
             margin-top: 20px;
-
             color: var(--gris);
-
+            font-size: 16px;
         }
-
 
 
         /* =====================================================
@@ -473,1178 +375,523 @@
         ====================================================== */
 
         .about {
-
             background: var(--creme);
-
         }
-
 
         .about-container {
-
             max-width: 1200px;
-
             margin: auto;
-
             display: grid;
-
             grid-template-columns: 1fr 1fr;
-
             gap: 70px;
-
             align-items: center;
-
         }
-
 
         .about-image {
-
             position: relative;
-
         }
-
 
         .about-image img {
-
             width: 100%;
-
             height: 500px;
-
             object-fit: cover;
-
             border-radius: 10px;
-
             box-shadow: 0 15px 35px rgba(0,0,0,0.16);
-
         }
-
 
         .about-image::after {
-
             content: "";
-
             position: absolute;
-
             left: -15px;
-
             bottom: -15px;
-
             width: 100px;
-
             height: 100px;
-
             border-left: 5px solid var(--chocolat);
-
             border-bottom: 5px solid var(--chocolat);
-
             z-index: 0;
-
         }
-
 
         .about-text {
-
             position: relative;
-
             z-index: 1;
-
         }
-
 
         .about-text h2 {
-
             font-size: 40px;
-
             color: var(--chocolat);
-
             margin-bottom: 18px;
-
         }
-
 
         .about-text .small-line {
-
             width: 70px;
-
             height: 3px;
-
             background: var(--chocolat-clair);
-
             margin-bottom: 30px;
-
         }
-
 
         .about-text p {
-
             color: #555;
-
             font-size: 16px;
-
             line-height: 1.9;
-
-            text-align: justify;
-
-        }
-
-        /* =====================================================
-           SERVICES style ici
-        ====================================================== */
-        /* =====================================================
-            SERVICES — VERSION PROFESSIONNELLE
-        ===================================================== */
-
-.services {
-    background: #ffffff;
-}
-
-
-/* EN-TÊTE */
-
-.services-intro {
-    max-width: 780px;
-    margin: 0 auto 65px;
-    text-align: center;
-}
-
-.services-intro h2 {
-    font-size: clamp(32px, 4vw, 46px);
-    color: var(--chocolat);
-    margin-bottom: 18px;
-}
-
-.services-intro .section-line {
-    width: 75px;
-    height: 3px;
-    background: var(--chocolat-clair);
-    margin: 0 auto 22px;
-}
-
-.services-intro p {
-    color: #707070;
-    line-height: 1.8;
-    font-size: 15px;
-}
-
-
-/* GRILLE */
-
-.services-grid {
-    max-width: 1250px;
-    margin: auto;
-
-    display: grid;
-
-    grid-template-columns: repeat(2, 1fr);
-
-    gap: 30px;
-}
-
-
-/* CARTE */
-
-.service-card {
-    position: relative;
-
-    display: grid;
-
-    grid-template-columns: 42% 58%;
-
-    min-height: 330px;
-
-    overflow: hidden;
-
-    background: #ffffff;
-
-    border: 1px solid #e8e4df;
-
-    border-radius: 14px;
-
-    box-shadow: 0 8px 25px rgba(59, 33, 20, 0.08);
-
-    transition:
-        transform 0.35s ease,
-        box-shadow 0.35s ease,
-        border-color 0.35s ease;
-}
-
-
-.service-card:hover {
-
-    transform: translateY(-8px);
-
-    box-shadow: 0 20px 45px rgba(59, 33, 20, 0.15);
-
-    border-color: #d7c4b6;
-}
-
-
-/* IMAGE */
-
-.service-image {
-
-    position: relative;
-
-    min-height: 330px;
-
-    overflow: hidden;
-}
-
-
-.service-image img {
-
-    width: 100%;
-
-    height: 100%;
-
-    object-fit: cover;
-
-    transition: transform 0.7s ease;
-}
-
-
-.service-card:hover .service-image img {
-
-    transform: scale(1.09);
-
-}
-
-
-/* VOILE SUR IMAGE */
-
-.service-image::after {
-
-    content: "";
-
-    position: absolute;
-
-    inset: 0;
-
-    background:
-        linear-gradient(
-            135deg,
-            rgba(59, 33, 20, 0.10),
-            rgba(59, 33, 20, 0.45)
-        );
-
-}
-
-
-/* NUMÉRO */
-
-.service-number {
-
-    position: absolute;
-
-    top: 18px;
-
-    left: 18px;
-
-    z-index: 2;
-
-    width: 48px;
-
-    height: 48px;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    border-radius: 50%;
-
-    background: rgba(255,255,255,0.94);
-
-    color: var(--chocolat);
-
-    font-size: 13px;
-
-    font-weight: 800;
-
-    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
-}
-
-
-/* CONTENU */
-
-.service-content {
-
-    position: relative;
-
-    padding: 32px 30px;
-
-    display: flex;
-
-    flex-direction: column;
-
-    justify-content: center;
-}
-
-
-/* PETITE ICÔNE */
-
-.service-icon {
-
-    width: 46px;
-
-    height: 46px;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    margin-bottom: 18px;
-
-    border-radius: 10px;
-
-    background: #f3ebe5;
-
-    color: var(--chocolat);
-
-    font-size: 19px;
-
-    transition: 0.3s;
-}
-
-
-.service-card:hover .service-icon {
-
-    background: var(--chocolat);
-
-    color: white;
-
-    transform: rotate(-4deg);
-}
-
-
-/* TITRE */
-
-.service-content h3 {
-
-    color: var(--chocolat);
-
-    font-size: 19px;
-
-    line-height: 1.4;
-
-    margin-bottom: 13px;
-
-}
-
-
-/* DESCRIPTION */
-
-.service-content > p {
-
-    color: #666;
-
-    font-size: 13.5px;
-
-    line-height: 1.75;
-
-    margin-bottom: 18px;
-}
-
-
-/* LISTE */
-
-.service-list {
-
-    list-style: none;
-
-    margin-bottom: 20px;
-}
-
-
-.service-list li {
-
-    display: flex;
-
-    align-items: flex-start;
-
-    gap: 8px;
-
-    margin-bottom: 7px;
-
-    color: #555;
-
-    font-size: 12.5px;
-
-    line-height: 1.5;
-}
-
-
-.service-list li i {
-
-    margin-top: 4px;
-
-    color: var(--vert);
-
-    font-size: 10px;
-}
-
-
-/* BOUTON */
-
-.service-link {
-
-    display: inline-flex;
-
-    align-items: center;
-
-    gap: 8px;
-
-    width: fit-content;
-
-    color: var(--chocolat);
-
-    font-size: 12.5px;
-
-    font-weight: 700;
-
-    transition: 0.3s;
-}
-
-
-.service-link i {
-
-    font-size: 11px;
-
-    transition: 0.3s;
-}
-
-
-.service-link:hover {
-
-    color: var(--vert);
-
-}
-
-
-.service-link:hover i {
-
-    transform: translateX(5px);
-
-}
-
-
-/* =====================================================
-   RESPONSIVE
-===================================================== */
-
-@media (max-width: 1000px) {
-
-    .services-grid {
-
-        grid-template-columns: 1fr;
-
-        max-width: 750px;
-    }
-
-}
-
-
-@media (max-width: 650px) {
-
-    .service-card {
-
-        grid-template-columns: 1fr;
-
-    }
-
-
-    .service-image {
-
-        min-height: 230px;
-
-        height: 230px;
-
-    }
-
-
-    .service-content {
-
-        padding: 28px 24px 30px;
-
-    }
-
-}
-
-        /* =====================================================
-           TÉMOIGNAGES
-        ====================================================== */
-
-        .testimonials {
-
-            background: var(--creme);
-
-            overflow: hidden;
-
+            margin-bottom: 18px;
         }
 
 
-        .testimonial-slider {
+        /* =====================================================
+           SERVICES
+        ====================================================== */
 
-            max-width: 850px;
+        .services {
+            background: #ffffff;
+        }
 
+        .services-grid {
+            max-width: 1250px;
             margin: auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
 
+        .service-card {
+            position: relative;
+            display: grid;
+            grid-template-columns: 42% 58%;
+            min-height: 330px;
             overflow: hidden;
-
+            background: #ffffff;
+            border: 1px solid #e8e4df;
+            border-radius: 14px;
+            box-shadow: 0 8px 25px rgba(59, 33, 20, 0.08);
+            transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
         }
 
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 45px rgba(59, 33, 20, 0.15);
+            border-color: #d7c4b6;
+        }
 
-        .testimonial-track {
+        .service-image {
+            position: relative;
+            min-height: 330px;
+            overflow: hidden;
+            background: #e8e0d8;
+        }
 
+        .service-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s ease;
+        }
+
+        .service-card:hover .service-image img {
+            transform: scale(1.09);
+        }
+
+        .service-image::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(59, 33, 20, 0.10), rgba(59, 33, 20, 0.45));
+        }
+
+        .service-number {
+            position: absolute;
+            top: 18px;
+            left: 18px;
+            z-index: 2;
+            width: 48px;
+            height: 48px;
             display: flex;
-
-            transition: transform 0.7s ease-in-out;
-
-        }
-
-
-        .testimonial {
-
-            min-width: 100%;
-
-            padding: 15px;
-
-        }
-
-
-        .testimonial-box {
-
-            background: white;
-
-            padding: 45px 50px;
-
-            border-radius: 12px;
-
-            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-
-            text-align: center;
-
-        }
-
-
-        .quote {
-
-            font-size: 42px;
-
-            color: var(--chocolat-clair);
-
-            margin-bottom: 15px;
-
-        }
-
-
-        .testimonial-text {
-
-            color: #555;
-
-            font-size: 16px;
-
-            line-height: 1.8;
-
-            font-style: italic;
-
-        }
-
-
-        .testimonial-name {
-
-            margin-top: 25px;
-
-            color: var(--chocolat);
-
-            font-weight: 700;
-
-        }
-
-
-        .testimonial-role {
-
-            font-size: 13px;
-
-            color: #888;
-
-            margin-top: 5px;
-
-        }
-
-
-        .testimonial-dots {
-
-            display: flex;
-
+            align-items: center;
             justify-content: center;
-
-            gap: 8px;
-
-            margin-top: 25px;
-
-        }
-
-
-        .dot {
-
-            width: 10px;
-
-            height: 10px;
-
             border-radius: 50%;
-
-            background: #ccc;
-
-            cursor: pointer;
-
-            transition: 0.3s;
-
+            background: rgba(255,255,255,0.94);
+            color: var(--chocolat);
+            font-size: 14px;
+            font-weight: 800;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
         }
 
+        .service-content {
+            padding: 32px 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
 
-        .dot.active {
-
-            background: var(--chocolat);
-
-            width: 28px;
-
+        .service-icon {
+            width: 46px;
+            height: 46px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 18px;
             border-radius: 10px;
-
+            background: #f3ebe5;
+            color: var(--chocolat);
+            font-size: 19px;
+            transition: 0.3s;
         }
+
+        .service-card:hover .service-icon {
+            background: var(--chocolat);
+            color: white;
+            transform: rotate(-4deg);
+        }
+
+        .service-content h3 {
+            color: var(--chocolat);
+            font-size: 19px;
+            line-height: 1.4;
+            margin-bottom: 13px;
+        }
+
+        .service-content > p {
+            color: #5f5f5f;
+            font-size: 14.5px;
+            line-height: 1.75;
+            margin-bottom: 18px;
+        }
+
+        .service-list {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .service-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            margin-bottom: 8px;
+            color: #4d4d4d;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .service-list li i {
+            margin-top: 5px;
+            color: var(--vert);
+            font-size: 11px;
+        }
+
+        .service-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            width: fit-content;
+            color: var(--chocolat);
+            font-size: 14px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .service-link i {
+            font-size: 12px;
+            transition: 0.3s;
+        }
+
+        .service-link:hover {
+            color: var(--vert);
+        }
+
+        .service-link:hover i {
+            transform: translateX(5px);
+        }
+
 
         /* =====================================================
-           CONTACT css
+           NOTRE DÉMARCHE
         ====================================================== */
 
-/* =====================================================
-   CONTACT — VERSION PROFESSIONNELLE
-===================================================== */
-
-.contact {
-    background: #f8f5f0;
-}
-
-
-/* CONTENEUR */
-
-.contact-container {
-
-    max-width: 1200px;
-
-    margin: auto;
-
-    display: grid;
-
-    grid-template-columns: 0.85fr 1.15fr;
-
-    gap: 55px;
-
-    align-items: stretch;
-
-}
-
-
-/* =====================================================
-   INFORMATIONS DE CONTACT
-===================================================== */
-
-.contact-info {
-
-    background: var(--chocolat);
-
-    padding: 45px 38px;
-
-    border-radius: 14px;
-
-    color: white;
-
-    box-shadow:
-        0 15px 35px rgba(59, 33, 20, 0.16);
-
-}
-
-
-.contact-info h3 {
-
-    font-size: 30px;
-
-    line-height: 1.3;
-
-    margin-bottom: 15px;
-
-}
-
-
-.contact-info > p {
-
-    color: rgba(255,255,255,0.78);
-
-    font-size: 14px;
-
-    line-height: 1.8;
-
-    margin-bottom: 35px;
-
-}
-
-
-/* =====================================================
-   CARTE CONTACT
-===================================================== */
-
-.contact-item {
-
-    display: flex;
-
-    align-items: flex-start;
-
-    gap: 17px;
-
-    padding: 18px 0;
-
-    border-bottom: 1px solid rgba(255,255,255,0.12);
-
-}
-
-
-.contact-item:last-child {
-
-    border-bottom: none;
-
-}
-
-
-.contact-icon {
-
-    min-width: 46px;
-
-    width: 46px;
-
-    height: 46px;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    border-radius: 50%;
-
-    background: rgba(255,255,255,0.12);
-
-    color: #E8C19F;
-
-    font-size: 17px;
-
-}
-
-
-.contact-item h4 {
-
-    font-size: 14px;
-
-    margin-bottom: 4px;
-
-    color: white;
-
-}
-
-
-.contact-item p {
-
-    color: rgba(255,255,255,0.72);
-
-    font-size: 13px;
-
-    line-height: 1.6;
-
-}
-
-
-/* LIENS */
-
-.contact-item a {
-
-    color: rgba(255,255,255,0.82);
-
-    transition: 0.3s;
-
-}
-
-
-.contact-item a:hover {
-
-    color: #E8C19F;
-
-}
-
-
-
-/* =====================================================
-   BOUTONS CONTACT
-===================================================== */
-
-.contact-buttons {
-
-    display: flex;
-
-    flex-wrap: wrap;
-
-    gap: 12px;
-
-    margin-top: 30px;
-
-}
-
-
-.contact-btn {
-
-    display: inline-flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    gap: 9px;
-
-    padding: 12px 17px;
-
-    border-radius: 6px;
-
-    font-size: 12px;
-
-    font-weight: 700;
-
-    transition: 0.3s;
-
-}
-
-
-.contact-btn-email {
-
-    background: white;
-
-    color: var(--chocolat);
-
-}
-
-
-.contact-btn-email:hover {
-
-    background: #f0e5dc;
-
-    transform: translateY(-3px);
-
-}
-
-
-.contact-btn-whatsapp {
-
-    background: #25D366;
-
-    color: white;
-
-}
-
-
-.contact-btn-whatsapp:hover {
-
-    background: #1da851;
-
-    transform: translateY(-3px);
-
-}
-
-/* =====================================================
-   BOUTON LOCALISATION
-===================================================== */
-
-.contact-map-button {
-
-    display: inline-flex;
-
-    align-items: center;
-
-    gap: 10px;
-
-    margin-top: 20px;
-
-    padding: 13px 18px;
-
-    border: 1px solid rgba(255, 255, 255, 0.35);
-
-    border-radius: 7px;
-
-    color: white;
-
-    text-decoration: none;
-
-    font-size: 12px;
-
-    font-weight: 700;
-
-    transition: 0.3s;
-}
-
-
-.contact-map-button:hover {
-
-    background: white;
-
-    color: var(--chocolat);
-
-}
-
-
-
-/* =====================================================
-   FORMULAIRE
-===================================================== */
-
-.contact-form {
-
-    background: white;
-
-    padding: 42px;
-
-    border-radius: 14px;
-
-    box-shadow:
-        0 12px 35px rgba(59,33,20,0.08);
-
-}
-
-
-.contact-form h3 {
-
-    color: var(--chocolat);
-
-    font-size: 25px;
-
-    margin-bottom: 8px;
-
-}
-
-
-.contact-form-intro {
-
-    color: #777;
-
-    font-size: 13px;
-
-    line-height: 1.7;
-
-    margin-bottom: 28px;
-
-}
-
-
-.form-row {
-
-    display: grid;
-
-    grid-template-columns: 1fr 1fr;
-
-    gap: 18px;
-
-}
-
-
-.form-group {
-
-    margin-bottom: 20px;
-
-}
-
-
-.form-group label {
-
-    display: block;
-
-    margin-bottom: 8px;
-
-    color: var(--chocolat);
-
-    font-size: 13px;
-
-    font-weight: 700;
-
-}
-
-
-.form-group input,
-
-.form-group textarea {
-
-    width: 100%;
-
-    padding: 14px 16px;
-
-    border: 1px solid #ded9d4;
-
-    border-radius: 7px;
-
-    font-family: inherit;
-
-    font-size: 13px;
-
-    color: #333;
-
-    background: #fff;
-
-    outline: none;
-
-    transition: 0.3s;
-
-}
-
-
-.form-group input:focus,
-
-.form-group textarea:focus {
-
-    border-color: var(--chocolat);
-
-    box-shadow:
-        0 0 0 3px rgba(90,50,30,0.08);
-
-}
-
-
-.form-group textarea {
-
-    min-height: 155px;
-
-    resize: vertical;
-
-}
-
-
-/* BOUTON ENVOYER */
-
-.submit-btn {
-
-    width: 100%;
-
-    padding: 15px 20px;
-
-    border: none;
-
-    border-radius: 7px;
-
-    background: var(--chocolat);
-
-    color: white;
-
-    font-family: inherit;
-
-    font-size: 13px;
-
-    font-weight: 700;
-
-    cursor: pointer;
-
-    transition: 0.3s;
-
-}
-
-
-.submit-btn:hover {
-
-    background: var(--chocolat-fonce);
-
-    transform: translateY(-2px);
-
-}
-
-
-/* =====================================================
-   PETIT TEXTE DE CONFIANCE
-===================================================== */
-
-.contact-note {
-
-    display: flex;
-
-    align-items: center;
-
-    gap: 8px;
-
-    margin-top: 15px;
-
-    color: #888;
-
-    font-size: 11px;
-
-}
-
-
-.contact-note i {
-
-    color: var(--vert);
-
-}
-
-
-
-/* =====================================================
-   RESPONSIVE
-===================================================== */
-
-@media (max-width: 900px) {
-
-    .contact-container {
-
-        grid-template-columns: 1fr;
-
-    }
-
-}
-
-
-@media (max-width: 600px) {
-
-    .contact-info {
-
-        padding: 35px 25px;
-
-    }
-
-
-    .contact-form {
-
-        padding: 28px 22px;
-
-    }
-
-
-    .form-row {
-
-        grid-template-columns: 1fr;
-
-        gap: 0;
-
-    }
-
-
-    .contact-buttons {
-
-        flex-direction: column;
-
-    }
-
-
-    .contact-btn {
-
-        width: 100%;
-
-    }
-
-}
-
+        .process {
+            background: var(--creme);
+        }
+
+        .process-grid {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 26px;
+        }
+
+        .process-step {
+            position: relative;
+            background: white;
+            padding: 38px 26px 32px;
+            border-radius: 14px;
+            border-top: 4px solid var(--vert);
+            box-shadow: 0 10px 30px rgba(59,33,20,0.07);
+            text-align: center;
+        }
+
+        .process-number {
+            width: 54px;
+            height: 54px;
+            margin: 0 auto 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: var(--chocolat);
+            color: white;
+            font-size: 20px;
+        }
+
+        .process-step h3 {
+            color: var(--chocolat);
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        .process-step p {
+            color: #5f5f5f;
+            font-size: 14.5px;
+            line-height: 1.75;
+        }
+
+
+        /* =====================================================
+           CONTACT
+        ====================================================== */
+
+        .contact {
+            background: #ffffff;
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            gap: 55px;
+            align-items: stretch;
+        }
+
+        .contact-info {
+            background: var(--chocolat);
+            padding: 45px 38px;
+            border-radius: 14px;
+            color: white;
+            box-shadow: 0 15px 35px rgba(59, 33, 20, 0.16);
+        }
+
+        .contact-info h3 {
+            font-size: 30px;
+            line-height: 1.3;
+            margin-bottom: 15px;
+        }
+
+        .contact-info > p {
+            color: rgba(255,255,255,0.85);
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 35px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 17px;
+            padding: 18px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.12);
+        }
+
+        .contact-item:last-of-type {
+            border-bottom: none;
+        }
+
+        .contact-icon {
+            min-width: 46px;
+            width: 46px;
+            height: 46px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.12);
+            color: #E8C19F;
+            font-size: 17px;
+        }
+
+        .contact-item h4 {
+            font-size: 15px;
+            margin-bottom: 4px;
+            color: white;
+        }
+
+        .contact-item p {
+            color: rgba(255,255,255,0.85);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .contact-item a {
+            color: rgba(255,255,255,0.92);
+            transition: 0.3s;
+            word-break: break-word;
+        }
+
+        .contact-item a:hover {
+            color: #E8C19F;
+        }
+
+        .contact-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 13px 18px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .contact-btn-email {
+            background: white;
+            color: var(--chocolat);
+        }
+
+        .contact-btn-email:hover {
+            background: #f0e5dc;
+            transform: translateY(-3px);
+        }
+
+        .contact-btn-whatsapp {
+            background: #1da851;
+            color: white;
+        }
+
+        .contact-btn-whatsapp:hover {
+            background: #178a43;
+            transform: translateY(-3px);
+        }
+
+        .contact-map-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 20px;
+            padding: 13px 18px;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            border-radius: 7px;
+            color: white;
+            font-size: 14px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .contact-map-button:hover {
+            background: white;
+            color: var(--chocolat);
+        }
+
+        .contact-form {
+            background: var(--creme);
+            padding: 42px;
+            border-radius: 14px;
+            box-shadow: 0 12px 35px rgba(59,33,20,0.08);
+        }
+
+        .contact-form h3 {
+            color: var(--chocolat);
+            font-size: 25px;
+            margin-bottom: 8px;
+        }
+
+        .contact-form-intro {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 28px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--chocolat);
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1px solid #ded9d4;
+            border-radius: 7px;
+            font-family: inherit;
+            font-size: 15px;
+            color: #333;
+            background: #fff;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--chocolat);
+            box-shadow: 0 0 0 3px rgba(90,50,30,0.1);
+        }
+
+        .form-group textarea {
+            min-height: 155px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 16px 20px;
+            border: none;
+            border-radius: 7px;
+            background: var(--chocolat);
+            color: white;
+            font-family: inherit;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: var(--chocolat-fonce);
+            transform: translateY(-2px);
+        }
+
+        .contact-note {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            margin-top: 15px;
+            color: #666;
+            font-size: 12.5px;
+            line-height: 1.5;
+        }
+
+        .contact-note i {
+            color: var(--vert);
+            margin-top: 3px;
+        }
 
 
         /* =====================================================
@@ -1652,260 +899,211 @@
         ====================================================== */
 
         footer {
-
             background: var(--chocolat-fonce);
-
             color: white;
-
             padding: 50px 8% 25px;
-
             text-align: center;
-
         }
-
 
         .footer-logo img {
-
             height: 55px;
-
+            width: auto;
             margin: 0 auto 20px;
-
         }
-
 
         .footer-text {
-
             max-width: 600px;
-
             margin: 0 auto 25px;
-
-            color: rgba(255,255,255,0.75);
-
+            color: rgba(255,255,255,0.8);
             font-size: 14px;
-
             line-height: 1.7;
-
         }
-
 
         .social-links {
-
             display: flex;
-
             justify-content: center;
-
             gap: 12px;
-
             margin-bottom: 30px;
-
         }
-
 
         .social-links a {
-
-            width: 42px;
-
-            height: 42px;
-
+            width: 44px;
+            height: 44px;
             display: flex;
-
             align-items: center;
-
             justify-content: center;
-
             border-radius: 50%;
-
             background: rgba(255,255,255,0.1);
-
             color: white;
-
             transition: 0.3s;
-
         }
-
 
         .social-links a:hover {
-
             background: var(--chocolat-clair);
-
             transform: translateY(-3px);
-
         }
-
 
         .copyright {
-
             padding-top: 22px;
-
             border-top: 1px solid rgba(255,255,255,0.1);
-
-            font-size: 12px;
-
-            color: rgba(255,255,255,0.55);
-
+            font-size: 12.5px;
+            color: rgba(255,255,255,0.65);
         }
-
 
 
         /* =====================================================
-           ANIMATION AU SCROLL
+           ANIMATION AU DÉFILEMENT
         ====================================================== */
 
         .reveal {
-
             opacity: 0;
-
             transform: translateY(30px);
-
-            transition: 0.8s ease;
-
+            transition: opacity 0.8s ease, transform 0.8s ease;
         }
-
 
         .reveal.show {
-
             opacity: 1;
-
             transform: translateY(0);
-
         }
 
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .reveal { opacity: 1; transform: none; transition: none; }
+            .scroll-down i { animation: none; }
+            * { transition-duration: 0.01ms !important; }
+        }
 
 
         /* =====================================================
            RESPONSIVE
         ====================================================== */
 
-        @media (max-width: 1000px) {
-
-            .services-grid {
-
+        @media (max-width: 1100px) {
+            .process-grid {
                 grid-template-columns: repeat(2, 1fr);
+            }
+        }
 
+        @media (max-width: 1000px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+                max-width: 750px;
             }
 
             .about-container {
-
                 grid-template-columns: 1fr;
-
                 gap: 45px;
-
             }
 
             .about-image img {
-
                 height: 400px;
-
             }
 
             .contact-container {
-
                 grid-template-columns: 1fr;
-
             }
-
         }
-
-
 
         @media (max-width: 800px) {
-
             .navbar {
-
                 padding: 0 5%;
-
             }
-
 
             .logo img {
-
                 height: 52px;
-
                 max-width: 160px;
-
             }
-
 
             .menu-toggle {
-
                 display: block;
-
             }
-
 
             .nav-links {
-
                 position: absolute;
-
                 top: 80px;
-
-                right: -100%;
-
+                left: 0;
                 width: 100%;
-
                 padding: 30px;
-
                 flex-direction: column;
-
                 background: var(--chocolat);
-
                 gap: 25px;
-
-                transition: 0.4s;
-
+                box-shadow: 0 12px 20px rgba(0,0,0,0.18);
+                opacity: 0;
+                visibility: hidden;
+                transform: translateY(-12px);
+                transition: 0.3s;
             }
-
 
             .nav-links.active {
-
-                right: 0;
-
+                opacity: 1;
+                visibility: visible;
+                transform: translateY(0);
             }
 
+            .nav-links a {
+                font-size: 16px;
+            }
 
             .hero {
-
                 background-attachment: scroll;
-
             }
-
 
             .section {
-
                 padding: 75px 6%;
-
             }
-
-
-            .services-grid {
-
-                grid-template-columns: 1fr;
-
-            }
-
 
             .about-text h2 {
-
                 font-size: 32px;
-
             }
 
-
-            .testimonial-box {
-
-                padding: 35px 25px;
-
+            .about-image::after {
+                display: none;
             }
-
-
-            .contact-form {
-
-                padding: 25px;
-
-            }
-
         }
 
+        @media (max-width: 650px) {
+            .service-card {
+                grid-template-columns: 1fr;
+            }
+
+            .service-image {
+                min-height: 230px;
+                height: 230px;
+            }
+
+            .service-content {
+                padding: 28px 24px 30px;
+            }
+
+            .process-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info {
+                padding: 35px 25px;
+            }
+
+            .contact-form {
+                padding: 28px 22px;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .contact-buttons {
+                flex-direction: column;
+            }
+
+            .contact-btn {
+                width: 100%;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+            }
+        }
 
     </style>
 
@@ -1915,6 +1113,7 @@
 
 <body>
 
+    <a href="#contenu" class="skip-link">Aller au contenu</a>
 
 
     <!-- =====================================================
@@ -1923,53 +1122,33 @@
 
     <header class="navbar">
 
-
-        <a href="#accueil" class="logo">
-
-            <img src="images/logo.png"
-                 alt="Logo IVFT">
-
+        <a href="#accueil" class="logo" aria-label="IVFT – Accueil">
+            <img src="images/logo.png" alt="Logo IVFT" width="190" height="58">
         </a>
 
-
-        <nav>
-
+        <nav aria-label="Navigation principale">
             <ul class="nav-links" id="navLinks">
-
-                <li>
-                    <a href="#accueil">Accueil</a>
-                </li>
-
-                <li>
-                    <a href="#apropos">À propos</a>
-                </li>
-
-                <li>
-                    <a href="#services">Services</a>
-                </li>
-
-                <li>
-                    <a href="#temoignages">Témoignages</a>
-                </li>
-
-                <li>
-                    <a href="#contact">Contact</a>
-                </li>
-
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#demarche">Notre démarche</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-
         </nav>
 
-
-        <div class="menu-toggle" id="menuToggle">
-
+        <button class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Ouvrir le menu"
+                aria-expanded="false"
+                aria-controls="navLinks">
             <i class="fa-solid fa-bars"></i>
-
-        </div>
+        </button>
 
     </header>
 
 
+    <main id="contenu">
 
     <!-- =====================================================
          ACCUEIL
@@ -1984,26 +1163,32 @@
                 agricole et géospatiale
             </h1>
 
-
             <div class="hero-line"></div>
 
-
             <p class="hero-description">
-
-                Votre partenaire en gestion des ressources naturelles,
-                agriculture, élevage, cartographie et développement durable.
-
+                Votre partenaire à Beni et dans le Nord-Kivu en gestion des
+                ressources naturelles, foresterie, agriculture,
+                cartographie et développement durable.
             </p>
+
+            <div class="hero-buttons">
+
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Demander un devis
+                </a>
+
+                <a href="#services" class="btn btn-outline">
+                    Voir nos services
+                </a>
+
+            </div>
 
         </div>
 
-
-        <div class="scroll-down">
-
+        <div class="scroll-down" aria-hidden="true">
             Découvrir
-
             <i class="fa-solid fa-chevron-down"></i>
-
         </div>
 
     </section>
@@ -2016,55 +1201,39 @@
 
     <section class="section about" id="apropos">
 
-
         <div class="about-container">
 
-
-            <!-- IMAGE -->
-
             <div class="about-image reveal">
-
                 <img src="images/apropos.png"
-                     alt="IVFT - Gestion durable des ressources naturelles">
-
+                     alt="IVFT - Gestion durable des ressources naturelles"
+                     loading="lazy">
             </div>
-
-
-
-            <!-- TEXTE -->
 
             <div class="about-text reveal">
 
-                <h2>
-                    À propos d'IVFT
-                </h2>
-
+                <h2>À propos d'IVFT</h2>
 
                 <div class="small-line"></div>
 
+                <p>
+                    IVFT – Ingénierie Verte des Forêts et des Terres est un
+                    cabinet de consultance basé à Beni (Nord-Kivu), spécialisé
+                    en ingénierie environnementale, agriculture, cartographie
+                    et systèmes d'information géographique (SIG).
+                </p>
 
                 <p>
-
-                    IVFT – Ingénierie Verte des Forêts et des Terres est un
-                    cabinet de consultance spécialisé en ingénierie
-                    environnementale, agriculture, élevage, cartographie et
-                    systèmes d'information géographique (SIG).
-
-                    <br><br>
-
                     Nous accompagnons les institutions publiques, les ONG,
                     les entreprises, les coopératives et les producteurs en
-                    proposant des solutions innovantes et adaptées aux
-                    réalités du terrain.
+                    proposant des solutions adaptées aux réalités du terrain.
+                </p>
 
-                    <br><br>
-
+                <p>
                     Notre mission est de promouvoir une gestion durable des
                     ressources naturelles, d'améliorer les systèmes de
-                    production agricole et animale, et d'appuyer la prise de
-                    décision grâce à des analyses fiables et des technologies
+                    production agricole et d'appuyer la prise de décision
+                    grâce à des analyses fiables et des technologies
                     géospatiales modernes.
-
                 </p>
 
             </div>
@@ -2073,872 +1242,410 @@
 
     </section>
 
-    <!-- =====================================================
-         je commence ici service proprement dite
-    ====================================================== -->
 
-<!-- =====================================================
-     SERVICES
-===================================================== -->
-
-<section class="section services" id="services">
-
-
-    <!-- INTRODUCTION -->
-
-    <div class="services-intro reveal">
-
-        <h2>
-            Nos domaines d'expertise
-        </h2>
-
-        <div class="section-line"></div>
-
-        <p>
-            IVFT propose des services techniques et des solutions
-            adaptées aux enjeux environnementaux, agricoles,
-            forestiers et géospatiaux.
-        </p>
-
-    </div>
-
-
-
-    <div class="services-grid">
-
-
-
-        <!-- =================================================
-             SERVICE 01
-        ================================================== -->
-
-        <article class="service-card reveal">
-
-
-            <div class="service-image">
-
-                <img
-                    src="images/ressources.jpeg"
-                    alt="Gestion durable des ressources naturelles"
-                >
-
-                <div class="service-number">
-                    01
-                </div>
-
-            </div>
-
-
-
-            <div class="service-content">
-
-
-                <div class="service-icon">
-
-                    <i class="fa-solid fa-leaf"></i>
-
-                </div>
-
-
-                <h3>
-                    Gestion des ressources naturelles renouvelables
-                </h3>
-
-
-                <p>
-
-                    Nous accompagnons les acteurs dans la gestion,
-                    la conservation et la valorisation durable des
-                    ressources naturelles et de la biodiversité.
-
-                </p>
-
-
-                <ul class="service-list">
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Diagnostic des ressources naturelles
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Conservation de la biodiversité
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Gestion durable des terres et forêts
-                    </li>
-
-                </ul>
-
-
-                <a href="#contact" class="service-link">
-
-                    En savoir plus
-
-                    <i class="fa-solid fa-arrow-right"></i>
-
-                </a>
-
-
-            </div>
-
-        </article>
-
-
-
-        <!-- =================================================
-             SERVICE 02
-        ================================================== -->
-
-        <article class="service-card reveal">
-
-
-            <div class="service-image">
-
-                <img
-                    src="images/cartographie.jpeg"
-                    alt="Cartographie thématique et SIG"
-                >
-
-                <div class="service-number">
-                    02
-                </div>
-
-            </div>
-
-
-
-            <div class="service-content">
-
-
-                <div class="service-icon">
-
-                    <i class="fa-solid fa-map-location-dot"></i>
-
-                </div>
-
-
-                <h3>
-                    Cartographie thématique et analyses SIG
-                </h3>
-
-
-                <p>
-
-                    Nous transformons les données géographiques en
-                    informations utiles à la planification, au suivi
-                    des territoires et à la prise de décision.
-
-                </p>
-
-
-                <ul class="service-list">
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Cartographie thématique
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Analyses spatiales et SIG
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Télédétection et analyse d'images satellites
-                    </li>
-
-                </ul>
-
-
-                <a href="#contact" class="service-link">
-
-                    En savoir plus
-
-                    <i class="fa-solid fa-arrow-right"></i>
-
-                </a>
-
-
-            </div>
-
-        </article>
-
-
-
-        <!-- =================================================
-             SERVICE 03
-        ================================================== -->
-
-        <article class="service-card reveal">
-
-
-            <div class="service-image">
-
-                <img
-                    src="images/foresterie.jpg"
-                    alt="Plans de gestion forestière et aménagement"
-                >
-
-                <div class="service-number">
-                    03
-                </div>
-
-            </div>
-
-
-
-            <div class="service-content">
-
-
-                <div class="service-icon">
-
-                    <i class="fa-solid fa-tree"></i>
-
-                </div>
-
-
-                <h3>
-                    Plans de gestion forestière et aménagement
-                </h3>
-
-
-                <p>
-
-                    Nous contribuons à la planification et à la gestion
-                    des espaces forestiers afin de concilier conservation,
-                    production et développement local.
-
-                </p>
-
-
-                <ul class="service-list">
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Plans de gestion et d'aménagement
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Inventaires et diagnostics forestiers
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Suivi de l'évolution des espaces forestiers
-                    </li>
-
-                </ul>
-
-
-                <a href="#contact" class="service-link">
-
-                    En savoir plus
-
-                    <i class="fa-solid fa-arrow-right"></i>
-
-                </a>
-
-
-            </div>
-
-        </article>
-
-
-
-        <!-- =================================================
-             SERVICE 04
-        ================================================== -->
-
-        <article class="service-card reveal">
-
-
-            <div class="service-image">
-
-                <img
-                    src="images/agriculture.jpg"
-                    alt="Agriculture durable"
-                >
-
-                <div class="service-number">
-                    04
-                </div>
-
-            </div>
-
-
-
-            <div class="service-content">
-
-
-                <div class="service-icon">
-
-                    <i class="fa-solid fa-seedling"></i>
-
-                </div>
-
-
-                <h3>
-                    Agriculture et systèmes de production
-                </h3>
-
-
-                <p>
-
-                    Nous appuyons les producteurs, coopératives et
-                    organisations agricoles dans l'amélioration durable
-                    de leurs systèmes de production.
-
-                </p>
-
-
-                <ul class="service-list">
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Diagnostic des systèmes agricoles
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Gestion durable des terres agricoles
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Conseil et accompagnement des producteurs
-                    </li>
-
-                </ul>
-
-
-                <a href="#contact" class="service-link">
-
-                    En savoir plus
-
-                    <i class="fa-solid fa-arrow-right"></i>
-
-                </a>
-
-
-            </div>
-
-        </article>
-
-
-    </div>
-
-</section>
 
     <!-- =====================================================
-         TÉMOIGNAGES
+         SERVICES
     ====================================================== -->
 
-    <section class="section testimonials" id="temoignages">
-
+    <section class="section services" id="services">
 
         <div class="section-header reveal">
-
-            <h2>
-                Témoignages
-            </h2>
-
+            <h2>Nos domaines d'expertise</h2>
             <div class="section-line"></div>
-
             <p>
-                Ils parlent de leur expérience avec IVFT.
+                IVFT propose des services techniques et des solutions
+                adaptées aux enjeux environnementaux, agricoles,
+                forestiers et géospatiaux.
             </p>
-
         </div>
 
 
+        <div class="services-grid">
 
-        <div class="testimonial-slider">
+            <!-- SERVICE 01 -->
+            <article class="service-card reveal">
 
+                <div class="service-image">
+                    <img src="images/ressources.jpeg"
+                         alt="Gestion durable des ressources naturelles"
+                         loading="lazy">
+                    <div class="service-number">01</div>
+                </div>
 
-            <div class="testimonial-track" id="testimonialTrack">
+                <div class="service-content">
 
-
-
-                <!-- TÉMOIGNAGE 1 -->
-
-                <div class="testimonial">
-
-                    <div class="testimonial-box">
-
-                        <div class="quote">
-                            <i class="fa-solid fa-quote-left"></i>
-                        </div>
-
-
-                        <p class="testimonial-text">
-
-                            « IVFT nous a accompagnés dans l'analyse de nos
-                            données territoriales et nous a permis de mieux
-                            comprendre les réalités de notre zone
-                            d'intervention. »
-
-                        </p>
-
-
-                        <div class="testimonial-name">
-                            Témoignage client
-                        </div>
-
-
-                        <div class="testimonial-role">
-                            Partenaire IVFT
-                        </div>
-
+                    <div class="service-icon" aria-hidden="true">
+                        <i class="fa-solid fa-leaf"></i>
                     </div>
+
+                    <h3>Gestion des ressources naturelles renouvelables</h3>
+
+                    <p>
+                        Nous accompagnons les acteurs dans la gestion,
+                        la conservation et la valorisation durable des
+                        ressources naturelles et de la biodiversité.
+                    </p>
+
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check"></i> Diagnostic des ressources naturelles</li>
+                        <li><i class="fa-solid fa-check"></i> Conservation de la biodiversité</li>
+                        <li><i class="fa-solid fa-check"></i> Gestion durable des terres et forêts</li>
+                    </ul>
+
+                    <a href="#contact" class="service-link">
+                        Nous consulter
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
 
                 </div>
 
+            </article>
 
 
-                <!-- TÉMOIGNAGE 2 -->
+            <!-- SERVICE 02 -->
+            <article class="service-card reveal">
 
-                <div class="testimonial">
+                <div class="service-image">
+                    <img src="images/cartographie.jpeg"
+                         alt="Cartographie thématique et SIG"
+                         loading="lazy">
+                    <div class="service-number">02</div>
+                </div>
 
-                    <div class="testimonial-box">
+                <div class="service-content">
 
-                        <div class="quote">
-                            <i class="fa-solid fa-quote-left"></i>
-                        </div>
-
-
-                        <p class="testimonial-text">
-
-                            « Une approche professionnelle, basée sur les
-                            données et adaptée aux réalités du terrain. »
-
-                        </p>
-
-
-                        <div class="testimonial-name">
-                            Témoignage client
-                        </div>
-
-
-                        <div class="testimonial-role">
-                            Organisation partenaire
-                        </div>
-
+                    <div class="service-icon" aria-hidden="true">
+                        <i class="fa-solid fa-map-location-dot"></i>
                     </div>
+
+                    <h3>Cartographie thématique et analyses SIG</h3>
+
+                    <p>
+                        Nous transformons les données géographiques en
+                        informations utiles à la planification, au suivi
+                        des territoires et à la prise de décision.
+                    </p>
+
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check"></i> Cartographie thématique</li>
+                        <li><i class="fa-solid fa-check"></i> Analyses spatiales et SIG</li>
+                        <li><i class="fa-solid fa-check"></i> Télédétection et analyse d'images satellites</li>
+                    </ul>
+
+                    <a href="#contact" class="service-link">
+                        Nous consulter
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
 
                 </div>
 
+            </article>
 
 
-                <!-- TÉMOIGNAGE 3 -->
+            <!-- SERVICE 03 -->
+            <article class="service-card reveal">
 
-                <div class="testimonial">
+                <div class="service-image">
+                    <img src="images/foresterie.jpg"
+                         alt="Plans de gestion forestière et aménagement"
+                         loading="lazy">
+                    <div class="service-number">03</div>
+                </div>
 
-                    <div class="testimonial-box">
+                <div class="service-content">
 
-                        <div class="quote">
-                            <i class="fa-solid fa-quote-left"></i>
-                        </div>
-
-
-                        <p class="testimonial-text">
-
-                            « L'utilisation des outils géospatiaux nous a
-                            permis d'améliorer considérablement notre prise
-                            de décision. »
-
-                        </p>
-
-
-                        <div class="testimonial-name">
-                            Témoignage client
-                        </div>
-
-
-                        <div class="testimonial-role">
-                            Partenaire IVFT
-                        </div>
-
+                    <div class="service-icon" aria-hidden="true">
+                        <i class="fa-solid fa-tree"></i>
                     </div>
+
+                    <h3>Plans de gestion forestière et aménagement</h3>
+
+                    <p>
+                        Nous contribuons à la planification et à la gestion
+                        des espaces forestiers afin de concilier conservation,
+                        production et développement local.
+                    </p>
+
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check"></i> Plans de gestion et d'aménagement</li>
+                        <li><i class="fa-solid fa-check"></i> Inventaires et diagnostics forestiers</li>
+                        <li><i class="fa-solid fa-check"></i> Suivi de l'évolution des espaces forestiers</li>
+                    </ul>
+
+                    <a href="#contact" class="service-link">
+                        Nous consulter
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
 
                 </div>
 
-
-            </div>
-
+            </article>
 
 
-            <!-- POINTS -->
+            <!-- SERVICE 04 -->
+            <article class="service-card reveal">
 
-            <div class="testimonial-dots">
+                <div class="service-image">
+                    <img src="images/agriculture.jpg"
+                         alt="Agriculture durable"
+                         loading="lazy">
+                    <div class="service-number">04</div>
+                </div>
 
-                <span class="dot active" data-slide="0"></span>
+                <div class="service-content">
 
-                <span class="dot" data-slide="1"></span>
+                    <div class="service-icon" aria-hidden="true">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
 
-                <span class="dot" data-slide="2"></span>
+                    <h3>Agriculture et systèmes de production</h3>
 
-            </div>
+                    <p>
+                        Nous appuyons les producteurs, coopératives et
+                        organisations agricoles dans l'amélioration durable
+                        de leurs systèmes de production.
+                    </p>
 
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check"></i> Diagnostic des systèmes agricoles</li>
+                        <li><i class="fa-solid fa-check"></i> Gestion durable des terres agricoles</li>
+                        <li><i class="fa-solid fa-check"></i> Conseil et accompagnement des producteurs</li>
+                    </ul>
+
+                    <a href="#contact" class="service-link">
+                        Nous consulter
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </article>
 
         </div>
 
     </section>
 
-<!-- =====================================================
-         CONTACT proprement
+
+
+    <!-- =====================================================
+         NOTRE DÉMARCHE (remplace les témoignages)
     ====================================================== -->
 
-<!-- =====================================================
-     CONTACT
-===================================================== -->
+    <section class="section process" id="demarche">
 
-<section class="section contact" id="contact">
-
-
-    <!-- EN-TÊTE -->
-
-    <div class="section-header reveal">
-
-        <h2>
-            Contactez-nous
-        </h2>
-
-        <div class="section-line"></div>
-
-        <p>
-
-            Une question, un projet ou besoin d'un accompagnement
-            professionnel ? Notre équipe est à votre écoute.
-
-        </p>
-
-    </div>
-
-
-
-    <div class="contact-container">
-
-
-
-        <!-- =================================================
-             INFORMATIONS
-        ================================================== -->
-
-        <div class="contact-info reveal">
-
-
-            <h3>
-                Parlons de votre projet
-            </h3>
-
-
+        <div class="section-header reveal">
+            <h2>Notre démarche</h2>
+            <div class="section-line"></div>
             <p>
-
-                Que vous soyez une institution publique, une ONG,
-                une entreprise, une coopérative ou un producteur,
-                IVFT vous accompagne dans vos projets
-                environnementaux, agricoles et géospatiaux.
-
+                Une méthode simple et transparente, de votre besoin
+                jusqu'aux résultats livrés.
             </p>
+        </div>
 
+        <div class="process-grid">
 
-
-            <!-- EMAIL -->
-
-            <div class="contact-item">
-
-
-                <div class="contact-icon">
-
-                    <i class="fa-solid fa-envelope"></i>
-
-                </div>
-
-
-                <div>
-
-                    <h4>
-                        Adresse e-mail
-                    </h4>
-
-
-                    <p>
-
-                        <a href="mailto:ivft.contact@gmail.com">
-
-                            ivft.contact@gmail.com
-
-                        </a>
-
-                    </p>
-
-                </div>
-
-
+            <div class="process-step reveal">
+                <div class="process-number"><i class="fa-solid fa-comments"></i></div>
+                <h3>1. Écoute et cadrage</h3>
+                <p>Nous comprenons votre besoin, votre zone d'intervention et vos objectifs avant de proposer une offre claire.</p>
             </div>
 
-
-
-            <!-- WHATSAPP -->
-
-            <div class="contact-item">
-
-
-                <div class="contact-icon">
-
-                    <i class="fa-brands fa-whatsapp"></i>
-
-                </div>
-
-
-                <div>
-
-                    <h4>
-                        WhatsApp / Téléphone
-                    </h4>
-
-
-                    <p>
-
-                        <a href="https://wa.me/243975370985"
-                           target="_blank">
-
-                            +243 975 370 985
-
-                        </a>
-
-                    </p>
-
-                </div>
-
-
+            <div class="process-step reveal">
+                <div class="process-number"><i class="fa-solid fa-location-crosshairs"></i></div>
+                <h3>2. Collecte de données</h3>
+                <p>Relevés de terrain, GPS, enquêtes numériques et images satellites pour disposer de données fiables.</p>
             </div>
 
-
-
-            <!-- ADRESSE -->
-
-            <div class="contact-item">
-
-
-                <div class="contact-icon">
-
-                    <i class="fa-solid fa-location-dot"></i>
-
-                </div>
-
-
-                <div>
-
-                    <h4>
-                        Adresse
-                    </h4>
-
-
-                    <p>
-
-                        Beni, Nord-Kivu
-
-                        <br>
-
-                        République démocratique du Congo
-
-                    </p>
-
-                </div>
-
-
+            <div class="process-step reveal">
+                <div class="process-number"><i class="fa-solid fa-layer-group"></i></div>
+                <h3>3. Analyse et traitement</h3>
+                <p>Traitement SIG, télédétection et analyses spatiales pour transformer les données en informations utiles.</p>
             </div>
 
-<!-- Carte de localisation -->
-
-<a
-    href="https://www.google.com/maps/search/?api=1&query=Beni%2C%20Nord-Kivu%2C%20RDC"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="contact-map-button">
-
-    <i class="fa-solid fa-map-location-dot"></i>
-
-    Voir notre localisation
-
-</a>
-
-            <!-- BOUTONS -->
-
-            <div class="contact-buttons">
-
-
-                <a
-                    href="mailto:ivft.contact@gmail.com"
-                    class="contact-btn contact-btn-email">
-
-                    <i class="fa-solid fa-envelope"></i>
-
-                    Envoyer un e-mail
-
-                </a>
-
-
-
-                <a
-                    href="https://wa.me/243975370985"
-                    target="_blank"
-                    class="contact-btn contact-btn-whatsapp">
-
-                    <i class="fa-brands fa-whatsapp"></i>
-
-                    WhatsApp
-
-                </a>
-
-
+            <div class="process-step reveal">
+                <div class="process-number"><i class="fa-solid fa-file-lines"></i></div>
+                <h3>4. Restitution</h3>
+                <p>Cartes, rapports et recommandations pratiques, présentés de façon claire pour appuyer vos décisions.</p>
             </div>
-
 
         </div>
 
+    </section>
 
 
-        <!-- =================================================
-             FORMULAIRE
-        ================================================== -->
 
-        <form
-            class="contact-form reveal"
-            action="#"
-            method="POST">
+    <!-- =====================================================
+         CONTACT
+    ====================================================== -->
 
+    <section class="section contact" id="contact">
 
-            <h3>
-                Envoyez-nous un message
-            </h3>
-
-
-            <p class="contact-form-intro">
-
-                Remplissez le formulaire ci-dessous et
-                présentez-nous votre besoin.
-
+        <div class="section-header reveal">
+            <h2>Contactez-nous</h2>
+            <div class="section-line"></div>
+            <p>
+                Une question, un projet ou besoin d'un accompagnement
+                professionnel ? Écrivez-nous, nous répondons rapidement.
             </p>
+        </div>
 
 
+        <div class="contact-container">
 
-            <!-- NOM + TÉLÉPHONE -->
+            <!-- INFORMATIONS -->
+            <div class="contact-info reveal">
 
-            <div class="form-row">
+                <h3>Parlons de votre projet</h3>
 
+                <p>
+                    Que vous soyez une institution publique, une ONG,
+                    une entreprise, une coopérative ou un producteur,
+                    IVFT vous accompagne dans vos projets
+                    environnementaux, agricoles et géospatiaux.
+                </p>
 
-                <div class="form-group">
+                <div class="contact-item">
+                    <div class="contact-icon" aria-hidden="true">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h4>Adresse e-mail</h4>
+                        <p><a href="mailto:ivft.contact@gmail.com">ivft.contact@gmail.com</a></p>
+                    </div>
+                </div>
 
-                    <label for="nom">
-                        Nom complet
-                    </label>
+                <div class="contact-item">
+                    <div class="contact-icon" aria-hidden="true">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <div>
+                        <h4>WhatsApp / Téléphone</h4>
+                        <p>
+                            <a href="https://wa.me/243975370985" target="_blank" rel="noopener noreferrer">
+                                +243 975 370 985
+                            </a>
+                        </p>
+                    </div>
+                </div>
 
-                    <input
-                        type="text"
-                        id="nom"
-                        name="nom"
-                        placeholder="Votre nom complet"
-                        required>
+                <div class="contact-item">
+                    <div class="contact-icon" aria-hidden="true">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <div>
+                        <h4>Adresse</h4>
+                        <p>
+                            Beni, Nord-Kivu
+                            <br>
+                            République démocratique du Congo
+                        </p>
+                    </div>
+                </div>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Beni%2C%20Nord-Kivu%2C%20RDC"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="contact-map-button">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    Voir notre localisation
+                </a>
+
+                <div class="contact-buttons">
+
+                    <a href="mailto:ivft.contact@gmail.com"
+                       class="contact-btn contact-btn-email">
+                        <i class="fa-solid fa-envelope"></i>
+                        Envoyer un e-mail
+                    </a>
+
+                    <a href="https://wa.me/243975370985"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="contact-btn contact-btn-whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        WhatsApp
+                    </a>
 
                 </div>
 
+            </div>
 
 
-                <div class="form-group">
+            <!-- FORMULAIRE -->
+            <form class="contact-form reveal" id="contactForm" novalidate>
 
-                    <label for="telephone">
-                        Téléphone
-                    </label>
+                <h3>Envoyez-nous un message</h3>
 
-                    <input
-                        type="tel"
-                        id="telephone"
-                        name="telephone"
-                        placeholder="+243..."
-                        required>
+                <p class="contact-form-intro">
+                    Remplissez le formulaire et présentez-nous votre besoin.
+                    Votre message sera préparé dans WhatsApp, il vous restera
+                    à l'envoyer.
+                </p>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="nom">Nom complet</label>
+                        <input type="text"
+                               id="nom"
+                               name="nom"
+                               placeholder="Votre nom complet"
+                               autocomplete="name"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telephone">Téléphone</label>
+                        <input type="tel"
+                               id="telephone"
+                               name="telephone"
+                               placeholder="+243..."
+                               autocomplete="tel"
+                               required>
+                    </div>
 
                 </div>
 
+                <div class="form-group">
+                    <label for="email">Adresse e-mail (facultatif)</label>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="exemple@email.com"
+                           autocomplete="email">
+                </div>
 
-            </div>
+                <div class="form-group">
+                    <label for="message">Votre message</label>
+                    <textarea id="message"
+                              name="message"
+                              placeholder="Décrivez votre projet ou votre demande..."
+                              required></textarea>
+                </div>
 
+                <button type="submit" class="submit-btn">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    &nbsp; Envoyer par WhatsApp
+                </button>
 
+                <div class="contact-note">
+                    <i class="fa-solid fa-lock"></i>
+                    <span>
+                        Vos informations sont utilisées uniquement
+                        pour répondre à votre demande.
+                    </span>
+                </div>
 
-            <!-- EMAIL -->
+            </form>
 
-            <div class="form-group">
+        </div>
 
-                <label for="email">
-                    Adresse e-mail
-                </label>
+    </section>
 
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="exemple@email.com"
-                    required>
-
-            </div>
-
-
-
-            <!-- MESSAGE -->
-
-            <div class="form-group">
-
-                <label for="message">
-                    Votre message
-                </label>
-
-                <textarea
-                    id="message"
-                    name="message"
-                    placeholder="Décrivez votre projet ou votre demande..."
-                    required></textarea>
-
-            </div>
+    </main>
 
 
-
-            <!-- BOUTON -->
-
-            <button
-                type="submit"
-                class="submit-btn">
-
-                <i class="fa-solid fa-paper-plane"></i>
-
-                &nbsp; Envoyer le message
-
-            </button>
-
-
-            <div class="contact-note">
-
-                <i class="fa-solid fa-lock"></i>
-
-                Vos informations sont utilisées uniquement
-                pour répondre à votre demande.
-
-            </div>
-
-
-        </form>
-
-
-    </div>
-
-</section>
-    
 
     <!-- =====================================================
          FOOTER
@@ -2946,56 +1653,44 @@
 
     <footer>
 
-
         <div class="footer-logo">
-
-            <img src="images/logo.png"
-                 alt="Logo IVFT">
-
+            <img src="images/logo.png" alt="Logo IVFT" loading="lazy">
         </div>
 
-
         <p class="footer-text">
-
             IVFT – Ingénierie Verte des Forêts et des Terres.
             Des solutions professionnelles pour une gestion durable
             des ressources naturelles, de l'agriculture et des territoires.
-
         </p>
-
 
         <div class="social-links">
 
-            <a href="https://www.facebook.com/profile.php?id=61577218957711" aria-label="Facebook">
-
+            <a href="https://www.facebook.com/profile.php?id=61577218957711"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Facebook">
                 <i class="fa-brands fa-facebook-f"></i>
-
             </a>
 
-
-            <a href="https://www.linkedin.com/company/ing%C3%A9nierie-verte-des-for%C3%AAts-et-des-terres/" aria-label="LinkedIn">
-
+            <a href="https://www.linkedin.com/company/ing%C3%A9nierie-verte-des-for%C3%AAts-et-des-terres/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="LinkedIn">
                 <i class="fa-brands fa-linkedin-in"></i>
-
             </a>
 
-
-            <a href="https://wa.me/243975370985?text=Bonjour%20IVFT%2C%20je%20souhaite%20obtenir%20plus%20d%27informations%20sur%20vos%20services." aria-label="WhatsApp">
-
+            <a href="https://wa.me/243975370985?text=Bonjour%20IVFT%2C%20je%20souhaite%20obtenir%20plus%20d%27informations%20sur%20vos%20services."
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="WhatsApp">
                 <i class="fa-brands fa-whatsapp"></i>
-
             </a>
-
 
         </div>
 
-
         <p class="copyright">
-
             © 2026 IVFT – Tous droits réservés.
-
         </p>
-
 
     </footer>
 
@@ -3007,148 +1702,98 @@
 
     <script>
 
+        /* MENU MOBILE */
 
-        /* =====================================================
-           MENU MOBILE
-        ====================================================== */
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
 
-        const menuToggle =
-            document.getElementById("menuToggle");
-
-
-        const navLinks =
-            document.getElementById("navLinks");
-
+        function setMenu(open) {
+            navLinks.classList.toggle("active", open);
+            menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
+            menuToggle.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+            menuToggle.innerHTML = open
+                ? '<i class="fa-solid fa-xmark"></i>'
+                : '<i class="fa-solid fa-bars"></i>';
+        }
 
         menuToggle.addEventListener("click", function () {
+            setMenu(!navLinks.classList.contains("active"));
+        });
 
-            navLinks.classList.toggle("active");
+        document.querySelectorAll(".nav-links a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                setMenu(false);
+            });
+        });
 
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") {
+                setMenu(false);
+            }
         });
 
 
-        document
-            .querySelectorAll(".nav-links a")
-            .forEach(function(link) {
+        /* ANIMATION AU DÉFILEMENT */
 
-                link.addEventListener("click", function() {
+        const revealElements = document.querySelectorAll(".reveal");
 
-                    navLinks.classList.remove("active");
+        if ("IntersectionObserver" in window) {
 
+            const observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("show");
+                        observer.unobserve(entry.target);
+                    }
                 });
+            }, { threshold: 0.15 });
 
+            revealElements.forEach(function (el) {
+                observer.observe(el);
             });
 
+        } else {
 
-
-        /* =====================================================
-           CARROUSEL TÉMOIGNAGES
-        ====================================================== */
-
-        const track =
-            document.getElementById("testimonialTrack");
-
-
-        const dots =
-            document.querySelectorAll(".dot");
-
-
-        let currentSlide = 0;
-
-
-        function showSlide(index) {
-
-            currentSlide = index;
-
-
-            track.style.transform =
-                `translateX(-${index * 100}%)`;
-
-
-            dots.forEach(function(dot, i) {
-
-                dot.classList.toggle(
-                    "active",
-                    i === index
-                );
-
+            revealElements.forEach(function (el) {
+                el.classList.add("show");
             });
 
         }
 
 
-        dots.forEach(function(dot) {
+        /* FORMULAIRE → WHATSAPP */
 
-            dot.addEventListener("click", function() {
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
 
-                showSlide(
-                    parseInt(dot.dataset.slide)
-                );
+            e.preventDefault();
 
-            });
+            const nom = document.getElementById("nom").value.trim();
+            const tel = document.getElementById("telephone").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const msg = document.getElementById("message").value.trim();
 
-        });
-
-
-        /* DÉFILEMENT AUTOMATIQUE */
-
-        setInterval(function() {
-
-            currentSlide++;
-
-            if (currentSlide >= dots.length) {
-
-                currentSlide = 0;
-
+            if (!nom || !tel || !msg) {
+                alert("Merci de remplir votre nom, votre téléphone et votre message.");
+                return;
             }
 
-            showSlide(currentSlide);
+            let texte = "Bonjour IVFT,\n\n" + msg + "\n\n" +
+                        "Nom : " + nom + "\n" +
+                        "Téléphone : " + tel;
 
-        }, 5000);
+            if (email) {
+                texte += "\nE-mail : " + email;
+            }
 
-
-
-        /* =====================================================
-           ANIMATION AU DÉFILEMENT
-        ====================================================== */
-
-        const revealElements =
-            document.querySelectorAll(".reveal");
-
-
-        const observer =
-            new IntersectionObserver(
-
-                function(entries) {
-
-                    entries.forEach(function(entry) {
-
-                        if (entry.isIntersecting) {
-
-                            entry.target.classList.add("show");
-
-                        }
-
-                    });
-
-                },
-
-                {
-                    threshold: 0.15
-                }
-
+            window.open(
+                "https://wa.me/243975370985?text=" + encodeURIComponent(texte),
+                "_blank",
+                "noopener"
             );
-
-
-        revealElements.forEach(function(element) {
-
-            observer.observe(element);
 
         });
 
-
     </script>
-
 
 </body>
 
